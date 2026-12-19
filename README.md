@@ -26,6 +26,8 @@ Import [collection.json](postman/collection.json) and [environment.json](postman
 - **Imaging** – Ellipsoid volume from supplied dimensions in the same script. It does not interpret images.
 - **Postman** – Requests for calculators, drug references, interactions, guidelines and account usage.
 
+- **FHIR medication mapping** – [Synthetic MedicationRequest example](fhir-medication-reference/README.md) that sends only explicitly mapped drug names to the interaction endpoint.
+
 ## Integration references
 
 - [API documentation](https://www.opicalc.com/developers/docs?utm_source=github&utm_medium=developer_referral&utm_campaign=api_examples&utm_content=docs)
