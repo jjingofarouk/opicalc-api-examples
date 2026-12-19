@@ -1,0 +1,38 @@
+# OpiCalc API examples
+
+Runnable examples for integrating structured clinical drug data, interaction lookup, guidelines, calculators, laboratory methods and quantitative imaging calculations into developer tools.
+
+## Get started
+
+1. Create a key in the [OpiCalc developer portal](https://www.opicalc.com/developers?utm_source=github&utm_medium=developer_referral&utm_campaign=api_examples&utm_content=readme#dashboard).
+2. Use Node.js 18 or later. Set `OPICALC_API_KEY` in your local server environment.
+3. Run any of the examples below. Each successful request uses your plan quota.
+
+```bash
+node agent/demo.mjs
+node quantitative/index.mjs lab
+node quantitative/index.mjs imaging
+npm test
+```
+
+## Postman
+
+Import [collection.json](postman/collection.json) and [environment.json](postman/environment.json) into Postman. Select the sandbox environment and set its private `apiKey` value. Start with Health check and Search drug names. Some endpoints require an eligible paid plan and can return HTTP 402.
+
+## Examples
+
+- **Agent tools** – [Function definitions and server-side dispatcher](agent/clinical-agent-tools.mjs) for drug search, reference retrieval and interaction lookup. The demo runs a search without calling a model. Connect the definitions to a compatible function-calling client and return results under the original tool-call ID.
+- **Laboratory** – [Deming method comparison](quantitative/index.mjs) using synthetic paired measurements.
+- **Imaging** – Ellipsoid volume from supplied dimensions in the same script. It does not interpret images.
+- **Postman** – Requests for calculators, drug references, interactions, guidelines and account usage.
+
+## Integration references
+
+- [API documentation](https://www.opicalc.com/developers/docs?utm_source=github&utm_medium=developer_referral&utm_campaign=api_examples&utm_content=docs)
+- [Laboratory workflows](https://www.opicalc.com/developers/use-cases/laboratory-method-validation?utm_source=github&utm_medium=developer_referral&utm_campaign=api_examples&utm_content=lab)
+- [Quantitative imaging](https://www.opicalc.com/developers/use-cases/quantitative-imaging?utm_source=github&utm_medium=developer_referral&utm_campaign=api_examples&utm_content=imaging)
+- [API data handling](https://www.opicalc.com/developers/data-handling)
+
+Keep keys on the server and out of source control. Use synthetic inputs when testing and avoid patient identifiers. Review the documentation, access terms and clinical limitations before integrating. A missing interaction match does not establish safety. The examples require appropriate independent clinical and privacy review for clinical use.
+
+The example code is MIT licensed. API access and data are subject to the OpiCalc service terms.
