@@ -28,6 +28,12 @@ Import [collection.json](postman/collection.json) and [environment.json](postman
 
 - **FHIR medication mapping** – [Synthetic MedicationRequest example](fhir-medication-reference/README.md) that sends only explicitly mapped drug names to the interaction endpoint.
 
+## VS Code extension
+
+The [OpiCalc API Tools extension](vscode/README.md) adds command-palette searches for drug references, calculators, guidelines and drug interactions. It stores the API key in VS Code Secret Storage. Marketplace publication requires an OpiCalc publisher account.
+
+Build a local VSIX from the extension directory with `npx @vscode/vsce package --no-dependencies`. Install it with `code --install-extension <file>.vsix`.
+
 ## Integration references
 
 - [API documentation](https://www.opicalc.com/developers/docs?utm_source=github&utm_medium=developer_referral&utm_campaign=api_examples&utm_content=docs)

@@ -1,0 +1,25 @@
+{
+  "name": "opicalc-api-tools",
+  "displayName": "OpiCalc API Tools",
+  "description": "Explore OpiCalc clinical reference API responses from the VS Code command palette.",
+  "version": "0.1.0",
+  "publisher": "opicalc",
+  "license": "MIT",
+  "engines": { "vscode": "^1.90.0" },
+  "categories": ["Other"],
+  "repository": { "type": "git", "url": "https://github.com/jjingofarouk/opicalc-api-examples.git" },
+  "homepage": "https://www.opicalc.com/developers/docs",
+  "main": "./extension.cjs",
+  "activationEvents": [],
+  "contributes": {
+    "commands": [
+      { "command": "opicalc.setKey", "title": "OpiCalc: Set API Key" },
+      { "command": "opicalc.deleteKey", "title": "OpiCalc: Delete API Key" },
+      { "command": "opicalc.drugs", "title": "OpiCalc: Search Drug References" },
+      { "command": "opicalc.calculators", "title": "OpiCalc: Search Clinical Calculators" },
+      { "command": "opicalc.guidelines", "title": "OpiCalc: Search Clinical Guidelines" },
+      { "command": "opicalc.interactions", "title": "OpiCalc: Look Up Drug Interaction" },
+      { "command": "opicalc.docs", "title": "OpiCalc: Open API Documentation" }
+    ]
+  }
+}
