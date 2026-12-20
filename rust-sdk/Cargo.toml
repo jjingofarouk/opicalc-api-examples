@@ -1,0 +1,18 @@
+[package]
+name = "opicalc"
+version = "1.0.0"
+edition = "2021"
+description = "Async Rust client for the OpiCalc clinical knowledge API"
+license = "MIT"
+repository = "https://github.com/jjingofarouk/opicalc-api-examples"
+homepage = "https://www.opicalc.com/developers"
+readme = "README.md"
+keywords = ["healthcare", "clinical", "medical", "api"]
+categories = ["api-bindings"]
+
+[dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
