@@ -34,6 +34,10 @@ The [OpiCalc API Tools extension](vscode/README.md) adds command-palette searche
 
 Build a local VSIX from the extension directory with `npx @vscode/vsce package --no-dependencies`. Install it with `code --install-extension <file>.vsix`.
 
+## Go SDK
+
+The [Go SDK](go-sdk/README.md) provides standard-library clients for drug references, interaction lookup, supported calculations and guidelines.
+
 ## Automation connectors
 
 - [Zapier integration source](zapier/README.md) provides drug reference search and interaction lookup. Public approval is pending.
