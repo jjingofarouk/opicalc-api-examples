@@ -47,6 +47,10 @@ Select the `bruno` collection after fetching the repository.
 
 [Render the public OpenAPI reference with Redocly CLI](redocly/README.md).
 
+## Make
+
+[Make HTTP scenario blueprint](make/README.md) for a health check and drug-name search. The blueprint is structurally checked and still needs an import test in Make.
+
 ## Postman
 
 Import [collection.json](postman/collection.json) and [environment.json](postman/environment.json) into Postman. Select the sandbox environment and set its private `apiKey` value. Start with Health check and Search drug names. Some endpoints require an eligible paid plan and can return HTTP 402.
