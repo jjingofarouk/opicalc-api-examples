@@ -15,6 +15,7 @@ This plugin connects a WordPress site to the hosted OpiCalc API. It requires an 
 
 Service information: https://www.opicalc.com/developers
 API data handling: https://www.opicalc.com/developers/data-handling
+Privacy policy: https://www.opicalc.com/privacy
 Service terms: https://www.opicalc.com/terms
 
 Review your data handling obligations and ensure your API plan permits the intended display. The output is a reference lookup, not a clinical recommendation.
