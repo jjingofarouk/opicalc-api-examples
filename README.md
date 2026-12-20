@@ -66,3 +66,7 @@ See [Swift client setup](SWIFT-SDK.md) for the Swift Package Manager dependency 
 ## Dify plugin
 
 The [OpiCalc Dify tool plugin](dify/opicalc/README.md) provides drug reference search and interaction lookup. Its source and local tests are in [dify](dify). Marketplace publication requires Dify runtime verification and review.
+
+## Ruby SDK
+
+The [Ruby SDK](ruby-sdk/README.md) provides server-side drug reference, interaction, calculation and guideline requests. Build the gem locally or use the GitHub release asset.
