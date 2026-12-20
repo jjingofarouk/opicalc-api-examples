@@ -20,7 +20,7 @@ jobs:
       - name: Test and build
         working-directory: ruby-sdk
         run: |
-          ruby -Ilib test/test_opicalc.rb
+          ruby -Ilib test/client_test.rb
           gem build opicalc.gemspec
       - name: Configure RubyGems credentials
         uses: rubygems/configure-rubygems-credentials@v1
