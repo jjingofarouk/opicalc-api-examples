@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <Version>1.0.0</Version>
+    <PackageId>OpiCalc.Client</PackageId>
+    <Authors>OpiCalc</Authors>
+    <Description>HTTP client for the OpiCalc Clinical and Drug API.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://www.opicalc.com/developers</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/jjingofarouk/opicalc-api-examples</RepositoryUrl>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);1591</NoWarn>
+  </PropertyGroup>
+  <ItemGroup><None Include="../README.md" Pack="true" PackagePath="/" /></ItemGroup>
+</Project>
