@@ -34,6 +34,12 @@ The [OpiCalc API Tools extension](vscode/README.md) adds command-palette searche
 
 Build a local VSIX from the extension directory with `npx @vscode/vsce package --no-dependencies`. Install it with `code --install-extension <file>.vsix`.
 
+## Automation connectors
+
+- [Zapier integration source](zapier/README.md) provides drug reference search and interaction lookup. Public approval is pending.
+- [Power Platform connector definition](power-platform/README.md) can be imported as a custom connector. Microsoft certification is pending.
+- [Deno SDK source](jsr-sdk/README.md) is prepared for JSR publication.
+
 ## Integration references
 
 - [API documentation](https://www.opicalc.com/developers/docs?utm_source=github&utm_medium=developer_referral&utm_campaign=api_examples&utm_content=docs)
