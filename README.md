@@ -123,3 +123,7 @@ The [Node.js playground](playground/README.md) can be imported into a private Co
 ## n8n workflow
 
 [Importable n8n workflow](n8n-workflow/README.md) uses an HTTP Header Auth credential.
+
+## WordPress
+
+- [OpiCalc Drug Reference plugin](wordpress-plugin/opicalc-reference/readme.txt) provides a site-authored drug lookup shortcode.
