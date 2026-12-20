@@ -107,3 +107,7 @@ The [Node.js playground](playground/README.md) can be imported into a private Co
 ## Orchestration
 
 [Dagster and Prefect examples](orchestration-example/README.md) wrap a reference lookup in a job and flow.
+
+## Node-RED
+
+[Importable Node-RED flow](node-red-flow/README.md) runs a synthetic reference search with server-side credentials.

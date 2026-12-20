@@ -1,0 +1,115 @@
+[
+  {
+    "id": "aabbccddeeff0001",
+    "type": "tab",
+    "label": "OpiCalc reference lookup",
+    "disabled": false,
+    "info": "Synthetic drug-reference lookup. Configure OPICALC_API_KEY in the Node-RED server environment."
+  },
+  {
+    "id": "aabbccddeeff0002",
+    "type": "inject",
+    "z": "aabbccddeeff0001",
+    "name": "Run example",
+    "props": [
+      {
+        "p": "payload"
+      }
+    ],
+    "repeat": "",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "",
+    "payload": "",
+    "payloadType": "str",
+    "x": 140,
+    "y": 100,
+    "wires": [
+      [
+        "aabbccddeeff0003"
+      ]
+    ]
+  },
+  {
+    "id": "aabbccddeeff0003",
+    "type": "function",
+    "z": "aabbccddeeff0001",
+    "name": "Prepare request",
+    "func": "const key = env.get('OPICALC_API_KEY');\nif (!key) {\n    node.error('Set OPICALC_API_KEY on the Node-RED server.');\n    return null;\n}\nmsg.method = 'GET';\nmsg.url = 'https://www.opicalc.com/api/v1/drugs/search?q=amoxicillin';\nmsg.headers = {'X-API-Key': key};\nreturn msg;",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 340,
+    "y": 100,
+    "wires": [
+      [
+        "aabbccddeeff0004"
+      ]
+    ]
+  },
+  {
+    "id": "aabbccddeeff0004",
+    "type": "http request",
+    "z": "aabbccddeeff0001",
+    "name": "OpiCalc API",
+    "method": "use",
+    "ret": "obj",
+    "paytoqs": "ignore",
+    "url": "",
+    "tls": "",
+    "persist": false,
+    "proxy": "",
+    "insecureHTTPParser": false,
+    "authType": "",
+    "senderr": false,
+    "headers": [],
+    "x": 540,
+    "y": 100,
+    "wires": [
+      [
+        "aabbccddeeff0005"
+      ]
+    ]
+  },
+  {
+    "id": "aabbccddeeff0005",
+    "type": "function",
+    "z": "aabbccddeeff0001",
+    "name": "Remove request metadata",
+    "func": "return {payload: msg.payload, statusCode: msg.statusCode};",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 790,
+    "y": 100,
+    "wires": [
+      [
+        "aabbccddeeff0006"
+      ]
+    ]
+  },
+  {
+    "id": "aabbccddeeff0006",
+    "type": "debug",
+    "z": "aabbccddeeff0001",
+    "name": "Reference result",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "payload",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 1010,
+    "y": 100,
+    "wires": []
+  }
+]
