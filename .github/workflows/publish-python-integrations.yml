@@ -1,0 +1,51 @@
+name: Publish Python integrations
+on:
+  workflow_dispatch:
+    inputs:
+      package:
+        description: Package to publish
+        required: true
+        type: choice
+        options:
+          - langchain-opicalc
+          - llama-index-tools-opicalc
+          - opicalc-airflow-provider
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build selected package
+        env:
+          PACKAGE: ${{ inputs.package }}
+        run: |
+          case "$PACKAGE" in
+            langchain-opicalc) dir=langchain-llamaindex/packages/langchain-opicalc ;;
+            llama-index-tools-opicalc) dir=langchain-llamaindex/packages/llama-index-tools-opicalc ;;
+            opicalc-airflow-provider) dir=airflow-provider ;;
+            *) exit 1 ;;
+          esac
+          python -m pip install build
+          python -m build "$dir" --outdir dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: python-distributions
+          path: dist/*
+          if-no-files-found: error
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: python-distributions
+          path: dist
+      - uses: pypa/gh-action-pypi-publish@release/v1
