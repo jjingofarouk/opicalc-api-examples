@@ -111,3 +111,7 @@ The [Node.js playground](playground/README.md) can be imported into a private Co
 ## Node-RED
 
 [Importable Node-RED flow](node-red-flow/README.md) runs a synthetic reference search with server-side credentials.
+
+## n8n workflow
+
+[Importable n8n workflow](n8n-workflow/README.md) uses an HTTP Header Auth credential.

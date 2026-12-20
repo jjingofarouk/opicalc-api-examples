@@ -1,0 +1,34 @@
+{
+  "name": "OpiCalc drug reference search",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "0a5b10ae-5b12-4ec6-bf6a-ff125e7fb201",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "url": "https://www.opicalc.com/api/v1/drugs/search?q=amoxicillin",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {}
+      },
+      "id": "d60dd7dd-84f6-4238-89c8-c3e92c882502",
+      "name": "Search OpiCalc references",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 300]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [[{"node": "Search OpiCalc references", "type": "main", "index": 0}]]
+    }
+  },
+  "settings": {"executionOrder": "v1"},
+  "active": false,
+  "pinData": {}
+}
