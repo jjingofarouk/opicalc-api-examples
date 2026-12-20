@@ -1,0 +1,15 @@
+meta {
+  name: Get structured clinical drug data
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/drugs/amoxicillin?fields=name,dosing,warnings
+  body: none
+  auth: none
+}
+
+headers {
+  X-API-Key: {{apiKey}}
+}

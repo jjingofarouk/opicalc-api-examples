@@ -1,0 +1,26 @@
+meta {
+  name: Compute eGFR (synthetic example)
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/calculators/compute
+  body: json
+  auth: none
+}
+
+headers {
+  X-API-Key: {{apiKey}}
+}
+
+body:json {
+  {
+    "calculator": "egfr-ckd-epi-2021",
+    "inputs": {
+      "creatinine_mg_dl": 1.2,
+      "age_years": 58,
+      "sex": "female"
+    }
+  }
+}

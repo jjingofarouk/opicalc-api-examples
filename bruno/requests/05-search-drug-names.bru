@@ -1,0 +1,15 @@
+meta {
+  name: Search drug names
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/drugs/search?q=amoxicillin
+  body: none
+  auth: none
+}
+
+headers {
+  X-API-Key: {{apiKey}}
+}

@@ -1,0 +1,15 @@
+meta {
+  name: Search guidelines
+  type: http
+  seq: 9
+}
+
+get {
+  url: {{baseUrl}}/guidelines?q=hypertension&country=uganda
+  body: none
+  auth: none
+}
+
+headers {
+  X-API-Key: {{apiKey}}
+}
