@@ -131,3 +131,7 @@ The [Node.js playground](playground/README.md) can be imported into a private Co
 ## PowerShell
 
 - [OpiCalcClinical module](powershell/README.md) provides drug, interaction, guideline and calculation commands.
+
+## LangChain and LlamaIndex
+
+[Server-side tools](langchain-llamaindex/README.md) expose OpiCalc reference and calculator operations through both frameworks. Mocked framework tests are included.
