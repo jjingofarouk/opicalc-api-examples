@@ -1,0 +1,2 @@
+haystack-ai>=3.6,<4
+opicalc>=1.0,<2

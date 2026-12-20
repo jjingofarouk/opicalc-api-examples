@@ -23,6 +23,10 @@ npm test
 
 [Run a synthetic medication interaction reference app](streamlit-demo/README.md) with server-side API access and offline UI tests.
 
+## Haystack
+
+[Haystack tool example](haystack-example/README.md) registers read-only OpiCalc reference tools.
+
 ## Postman
 
 Import [collection.json](postman/collection.json) and [environment.json](postman/environment.json) into Postman. Select the sandbox environment and set its private `apiKey` value. Start with Health check and Search drug names. Some endpoints require an eligible paid plan and can return HTTP 402.
