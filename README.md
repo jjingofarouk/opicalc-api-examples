@@ -70,3 +70,7 @@ The [OpiCalc Dify tool plugin](dify/opicalc/README.md) provides drug reference s
 ## Ruby SDK
 
 The [Ruby SDK](ruby-sdk/README.md) provides server-side drug reference, interaction, calculation and guideline requests. Build the gem locally or use the GitHub release asset.
+
+## Browser workspace
+
+The [Node.js playground](playground/README.md) can be imported into a private CodeSandbox or StackBlitz workspace. It runs fixed synthetic examples with the API key held server-side. [Open in StackBlitz](https://stackblitz.com/github/jjingofarouk/opicalc-api-examples/tree/main/playground) or [CodeSandbox](https://codesandbox.io/p/devbox/github/jjingofarouk/opicalc-api-examples/tree/main/playground).
