@@ -1,0 +1,36 @@
+{
+  "active": true,
+  "hubId": "opicalc-reference",
+  "name": "OpiCalc Reference",
+  "schema": "skill-1.0.0",
+  "version": "1.0.0",
+  "description": "Search OpiCalc drug and guideline references by topic. Use only non-identifying reference queries.",
+  "author": "OpiCalc",
+  "author_url": "https://github.com/jjingofarouk",
+  "license": "MIT",
+  "imported": true,
+  "setup_args": {
+    "OPICALC_API_KEY": {
+      "type": "string",
+      "required": true,
+      "input": {
+        "type": "text",
+        "default": "",
+        "placeholder": "Your OpiCalc API key",
+        "hint": "Use a scoped OpiCalc API key. Keep it out of agent prompts."
+      },
+      "value": ""
+    }
+  },
+  "entrypoint": {
+    "file": "handler.js",
+    "params": {
+      "resource": {"type": "string", "description": "Reference type, either drugs or guidelines."},
+      "query": {"type": "string", "description": "A non-identifying drug name or guideline topic."}
+    }
+  },
+  "examples": [
+    {"prompt": "Find drug references for amoxicillin.", "call": "{\"resource\":\"drugs\",\"query\":\"amoxicillin\"}"},
+    {"prompt": "Find guidelines on hypertension.", "call": "{\"resource\":\"guidelines\",\"query\":\"hypertension\"}"}
+  ]
+}
