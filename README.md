@@ -127,3 +127,7 @@ The [Node.js playground](playground/README.md) can be imported into a private Co
 ## WordPress
 
 - [OpiCalc Drug Reference plugin](wordpress-plugin/opicalc-reference/readme.txt) provides a site-authored drug lookup shortcode.
+
+## PowerShell
+
+- [OpiCalcClinical module](powershell/README.md) provides drug, interaction, guideline and calculation commands.
