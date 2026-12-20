@@ -62,3 +62,7 @@ The example code is MIT licensed. API access and data are subject to the OpiCalc
 ## Swift package
 
 See [Swift client setup](SWIFT-SDK.md) for the Swift Package Manager dependency and examples.
+
+## Dify plugin
+
+The [OpiCalc Dify tool plugin](dify/opicalc/README.md) provides drug reference search and interaction lookup. Its source and local tests are in [dify](dify). Marketplace publication requires Dify runtime verification and review.
