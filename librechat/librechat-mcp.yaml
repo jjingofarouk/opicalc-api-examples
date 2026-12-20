@@ -1,0 +1,12 @@
+# Merge into the mcpServers section of your existing librechat.yaml.
+mcpServers:
+  opicalc:
+    type: stdio
+    command: npx
+    args:
+      - '-y'
+      - '--package=https://github.com/jjingofarouk/opicalc-mcp/releases/download/v1.0.1/jjingofaroukk-opicalc-mcp-1.0.1.tgz'
+      - opicalc-mcp
+    env:
+      OPICALC_API_KEY: '${OPICALC_API_KEY}'
+    timeout: 30000
