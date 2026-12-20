@@ -2,6 +2,10 @@
 
 Explore structured drug references, interaction lookups, calculator catalogs and clinical guidelines from the VS Code command palette.
 
+## Installation
+
+Download the [VSIX release](https://github.com/jjingofarouk/opicalc-api-examples/releases/tag/vscode-v0.1.0), then use **Extensions → Install from VSIX** in VS Code. Marketplace publication is pending.
+
 ## Getting started
 
 1. Create an API key at [OpiCalc Developers](https://www.opicalc.com/developers?utm_source=vscode&utm_medium=extension&utm_campaign=api_tools).
