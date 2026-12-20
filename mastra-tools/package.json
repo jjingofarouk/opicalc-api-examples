@@ -1,0 +1,13 @@
+{
+  "name": "opicalc-mastra-tools-example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": { "test": "node --test tools.test.mjs", "demo": "node demo.mjs" },
+  "dependencies": {
+    "@mastra/core": "1.91.0",
+    "@opicalc/opicalc": "1.0.3",
+    "zod": "^4.0.0"
+  }
+}

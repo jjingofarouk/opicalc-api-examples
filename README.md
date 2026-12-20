@@ -26,6 +26,7 @@ npm test
 ## Agent frameworks
 
 - [AutoGen, Agno and Strands tools](agent-framework-tools/README.md) provide server-side reference lookups.
+- [Mastra tools](mastra-tools/README.md) register drug, interaction and guideline lookups.
 - [Flowise and Langflow MCP setup](flowise-langflow/README.md) connects the published MCP package.
 
 ## Haystack
