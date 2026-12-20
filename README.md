@@ -58,3 +58,7 @@ The [Go SDK](go-sdk/README.md) provides standard-library clients for drug refere
 Keep keys on the server and out of source control. Use synthetic inputs when testing and avoid patient identifiers. Review the documentation, access terms and clinical limitations before integrating. A missing interaction match does not establish safety. The examples require appropriate independent clinical and privacy review for clinical use.
 
 The example code is MIT licensed. API access and data are subject to the OpiCalc service terms.
+
+## Swift package
+
+See [Swift client setup](SWIFT-SDK.md) for the Swift Package Manager dependency and examples.
