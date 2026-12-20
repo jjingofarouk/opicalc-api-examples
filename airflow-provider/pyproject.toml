@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opicalc-airflow-provider"
+version = "1.0.0"
+description = "Third-party Apache Airflow provider for the OpiCalc API"
+requires-python = ">=3.10"
+dependencies = ["apache-airflow>=3.1,<4"]
+license = "MIT"
+
+[project.urls]
+Documentation = "https://www.opicalc.com/developers/docs"
+Source = "https://github.com/jjingofarouk/opicalc-api-examples/tree/main/airflow-provider"
+
+[project.entry-points.apache_airflow_provider]
+provider_info = "opicalc_airflow.provider:get_provider_info"
+
+[tool.setuptools.packages.find]
+where = ["src"]

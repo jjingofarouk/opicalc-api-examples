@@ -47,6 +47,10 @@ Select the `bruno` collection after fetching the repository.
 
 [Render the public OpenAPI reference with Redocly CLI](redocly/README.md).
 
+## Apache Airflow
+
+[OpiCalc Airflow provider](airflow-provider/README.md) supplies health and drug-search operators for Airflow 3.
+
 ## Make
 
 [Make HTTP scenario blueprint](make/README.md) for a health check and drug-name search. The blueprint is structurally checked and still needs an import test in Make.
