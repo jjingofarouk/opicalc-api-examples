@@ -1,0 +1,31 @@
+name: Publish Ruby SDK
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: registry-publish
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+      - name: Test and build
+        working-directory: ruby-sdk
+        run: |
+          ruby -Ilib test/test_opicalc.rb
+          gem build opicalc.gemspec
+      - name: Configure RubyGems credentials
+        uses: rubygems/configure-rubygems-credentials@v1
+        with:
+          owner: ${{ vars.RUBYGEMS_OWNER_ID }}
+      - name: Publish
+        working-directory: ruby-sdk
+        run: gem push opicalc-*.gem
