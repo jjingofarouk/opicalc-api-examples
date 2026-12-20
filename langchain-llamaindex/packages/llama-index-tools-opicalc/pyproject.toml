@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llama-index-tools-opicalc"
+version = "1.0.0"
+description = "OpiCalc clinical reference tools for LlamaIndex"
+requires-python = ">=3.10"
+license = "MIT"
+readme = "README.md"
+dependencies = ["llama-index-core>=0.12,<1"]
+
+[project.urls]
+Homepage = "https://www.opicalc.com/developers"
+Repository = "https://github.com/jjingofarouk/opicalc-api-examples"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/llama_index"]
