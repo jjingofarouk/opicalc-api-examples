@@ -1,0 +1,25 @@
+{
+  "type": "datasource",
+  "metadata": {},
+  "schema": {
+    "docs": "https://www.opicalc.com/developers/docs",
+    "friendlyName": "OpiCalc",
+    "type": "API",
+    "description": "Read clinical reference data from the OpiCalc API",
+    "datasource": {
+      "apiKey": { "type": "password", "required": true, "display": "OpiCalc API key" }
+    },
+    "query": {
+      "read": {
+        "type": "fields",
+        "fields": {
+          "operation": { "type": "string", "required": true, "default": "search_drugs" },
+          "query": { "type": "string", "required": false },
+          "slug": { "type": "string", "required": false },
+          "drug1": { "type": "string", "required": false },
+          "drug2": { "type": "string", "required": false }
+        }
+      }
+    }
+  }
+}

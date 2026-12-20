@@ -1,0 +1,15 @@
+{
+  "name": "budibase-datasource-opicalc",
+  "version": "1.0.0",
+  "description": "OpiCalc clinical reference datasource for self-hosted Budibase",
+  "license": "MIT",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.0",
+    "typescript": "5.7.3"
+  }
+}
