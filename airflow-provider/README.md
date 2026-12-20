@@ -27,3 +27,5 @@ responses and source context before clinical use.
 
 Documentation and API keys are available at https://www.opicalc.com/developers.
 Contact hello@opicalc.com for support.
+
+[OpiCalc setup guide](https://www.opicalc.com/developers/integrations/python/airflow?utm_source=github&utm_medium=repository&utm_campaign=python_integrations&utm_content=airflow) · [Integration support](mailto:hello@opicalc.com)
