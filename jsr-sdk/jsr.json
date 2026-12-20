@@ -1,0 +1,14 @@
+{
+  "name": "@opicalc/opicalc",
+  "version": "1.0.3",
+  "exports": "./mod.ts",
+  "publish": {
+    "include": [
+      "mod.ts",
+      "internal.js",
+      "types.d.ts",
+      "README.md",
+      "LICENSE"
+    ]
+  }
+}
