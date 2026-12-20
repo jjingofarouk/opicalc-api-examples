@@ -1,0 +1,13 @@
+{
+  "name": "opicalc-vercel-ai-sdk-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test", "demo": "node demo.mjs" },
+  "dependencies": {
+    "@opicalc/opicalc": "1.0.3",
+    "ai": "7.1.15",
+    "zod": "4.6.7"
+  }
+}

@@ -15,6 +15,10 @@ node quantitative/index.mjs imaging
 npm test
 ```
 
+## Vercel AI SDK
+
+[Server-side tool examples](vercel-ai-sdk/README.md) expose drug search, interaction lookup and guideline search to AI SDK agents.
+
 ## Postman
 
 Import [collection.json](postman/collection.json) and [environment.json](postman/environment.json) into Postman. Select the sandbox environment and set its private `apiKey` value. Start with Health check and Search drug names. Some endpoints require an eligible paid plan and can return HTTP 402.
