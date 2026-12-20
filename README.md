@@ -103,3 +103,7 @@ The [Node.js playground](playground/README.md) can be imported into a private Co
 
 - [DSPy tools](dspy-example/README.md) register read-only reference functions for an agent.
 - [Gradio demo](gradio-demo/README.md) runs a local drug reference search interface.
+
+## Orchestration
+
+[Dagster and Prefect examples](orchestration-example/README.md) wrap a reference lookup in a job and flow.

@@ -1,0 +1,3 @@
+opicalc==1.0.0
+dagster>=1.10,<2
+prefect>=3,<4
