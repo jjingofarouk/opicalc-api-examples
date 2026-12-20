@@ -13,3 +13,5 @@ From this directory run `npm ci`, set `OPICALC_API_KEY` to your sandbox key and 
 Never publish a preview with an API key enabled. Anyone with access to the preview could consume its quota. Keep the workspace private, use a sandbox key, and stop the server when finished. The example accepts only fixed inputs.
 
 Run `npm test` for local tests without an API key. API access and data are subject to OpiCalc service terms. Review results independently before clinical use.
+
+Create a sandbox key in the [developer portal](https://www.opicalc.com/developers?utm_source=playground&utm_medium=developer_referral&utm_campaign=api_starter#dashboard).

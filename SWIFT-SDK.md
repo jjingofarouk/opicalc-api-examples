@@ -20,3 +20,5 @@ The client also supports interaction lookup, supported calculator computation an
 Run `swift test` with a complete Swift toolchain. A toolchain-independent smoke test can also be compiled with `swiftc Sources/OpiCalcClient/OpiCalcClient.swift scripts/swift-sdk-smoke.swift -o /tmp/opicalc-smoke && /tmp/opicalc-smoke`.
 
 API documentation and support are at https://www.opicalc.com/developers/docs and hello@opicalc.com.
+
+Create a sandbox key in the [developer portal](https://www.opicalc.com/developers?utm_source=swift_sdk&utm_medium=package_referral&utm_campaign=swift_sdk#dashboard). Keep it in the server environment.

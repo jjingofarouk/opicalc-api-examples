@@ -6,7 +6,7 @@ Server-side Ruby client for structured clinical drug data, interaction lookup, s
 
 From this directory, run `gem build opicalc.gemspec`, then `gem install --local opicalc-1.0.0.gem`. The gem can also be installed from the GitHub release asset when available.
 
-Create a sandbox key at https://www.opicalc.com/developers and set `OPICALC_API_KEY` in your server environment.
+Create a sandbox key in the [developer portal](https://www.opicalc.com/developers?utm_source=ruby_sdk&utm_medium=package_referral&utm_campaign=ruby_sdk#dashboard) and set `OPICALC_API_KEY` in your server environment.
 
 ```ruby
 require 'opicalc'
