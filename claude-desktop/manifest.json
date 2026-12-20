@@ -1,0 +1,97 @@
+{
+  "manifest_version": "0.3",
+  "name": "opicalc",
+  "display_name": "OpiCalc Clinical Reference",
+  "version": "1.0.0",
+  "description": "Look up structured drug references, recorded interactions, clinical calculators and guidelines through the OpiCalc API.",
+  "author": {
+    "name": "OpiCalc",
+    "email": "hello@opicalc.com",
+    "url": "https://www.opicalc.com"
+  },
+  "homepage": "https://www.opicalc.com/developers",
+  "documentation": "https://www.opicalc.com/developers/docs",
+  "support": "https://www.opicalc.com/developers/help",
+  "license": "MIT",
+  "privacy_policies": [
+    "https://www.opicalc.com/developers/data-handling"
+  ],
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.mjs"
+      ],
+      "env": {
+        "OPICALC_API_KEY": "${user_config.api_key}"
+      }
+    }
+  },
+  "user_config": {
+    "api_key": {
+      "type": "string",
+      "title": "OpiCalc API key",
+      "description": "Your own OpiCalc API key from opicalc.com/developers. Access depends on your plan.",
+      "required": true,
+      "sensitive": true
+    }
+  },
+  "tools": [
+    {
+      "name": "search_drugs",
+      "description": "Search structured clinical drug data by name."
+    },
+    {
+      "name": "get_structured_clinical_drug_data",
+      "description": "Fetch structured clinical drug data by slug. Access depends on the API plan. Use fields to trim the response."
+    },
+    {
+      "name": "check_drug_interaction",
+      "description": "Check whether two drugs have a documented pairwise interaction."
+    },
+    {
+      "name": "get_interactions_for_drug",
+      "description": "List documented interactions for a single drug."
+    },
+    {
+      "name": "screen_medication_list",
+      "description": "Screen 2 to 20 drugs pairwise in a single request (Paid/Credits tier)."
+    },
+    {
+      "name": "search_calculators",
+      "description": "Search clinical calculator definitions by keyword or specialty."
+    },
+    {
+      "name": "get_calculator_schema",
+      "description": "Get the required input fields, units, and citation for a computable clinical calculator."
+    },
+    {
+      "name": "compute_calculator",
+      "description": "Compute a supported clinical calculator and return the result and reference information."
+    },
+    {
+      "name": "search_clinical_guidelines",
+      "description": "Search national and society clinical guidelines by disease, source, or country (Paid/Credits tier)."
+    },
+    {
+      "name": "compare_drug_data",
+      "description": "Compare two structured drug records. Access depends on the API plan."
+    },
+    {
+      "name": "convert_lab_units",
+      "description": "Convert a laboratory value between supported units for an analyte."
+    },
+    {
+      "name": "get_clinical_guideline",
+      "description": "Retrieve a structured guideline record by ID. Access depends on the API plan."
+    }
+  ],
+  "keywords": [
+    "opicalc",
+    "clinical-reference",
+    "drug-interactions",
+    "clinical-calculators"
+  ]
+}
