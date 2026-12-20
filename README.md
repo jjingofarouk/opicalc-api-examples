@@ -29,6 +29,10 @@ npm test
 
 ## Bruno
 
+[<img src="https://fetch.usebruno.com/button.svg" alt="Fetch in Bruno" width="128" height="32">](https://fetch.usebruno.com?url=https://github.com/jjingofarouk/opicalc-api-examples.git)
+
+Select the `bruno` collection after fetching the repository.
+
 [Open the Bruno collection](bruno/README.md) for Git-friendly API requests and a secret-key environment.
 
 ## Postman
