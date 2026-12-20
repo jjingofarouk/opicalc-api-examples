@@ -1,0 +1,9 @@
+name: opicalc
+description: Dart client for OpiCalc clinical drug data, interaction lookup, calculators, and guidelines.
+version: 1.0.0
+homepage: https://www.opicalc.com/developers
+repository: https://github.com/jjingofarouk/opicalc-api-examples/tree/main/dart-sdk
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  http: ^1.2.2
