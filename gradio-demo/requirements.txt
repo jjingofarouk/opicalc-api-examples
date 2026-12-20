@@ -1,0 +1,2 @@
+opicalc==1.0.0
+gradio>=5,<7

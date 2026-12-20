@@ -98,3 +98,8 @@ The [Ruby SDK](ruby-sdk/README.md) provides server-side drug reference, interact
 ## Browser workspace
 
 The [Node.js playground](playground/README.md) can be imported into a private CodeSandbox or StackBlitz workspace. It runs fixed synthetic examples with the API key held server-side. [Open in StackBlitz](https://stackblitz.com/github/jjingofarouk/opicalc-api-examples/tree/main/playground) or [CodeSandbox](https://codesandbox.io/p/devbox/github/jjingofarouk/opicalc-api-examples/tree/main/playground).
+
+## DSPy and Gradio
+
+- [DSPy tools](dspy-example/README.md) register read-only reference functions for an agent.
+- [Gradio demo](gradio-demo/README.md) runs a local drug reference search interface.
