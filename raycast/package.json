@@ -1,0 +1,45 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "opicalc-reference",
+  "title": "OpiCalc Reference",
+  "description": "Search structured drug references with your OpiCalc API key.",
+  "icon": "icon.png",
+  "author": "REPLACE_WITH_RAYCAST_HANDLE",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "categories": [
+    "Web",
+    "Productivity"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "search-drugs",
+      "title": "Search Drug References",
+      "description": "Search the OpiCalc drug reference catalog.",
+      "mode": "view"
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "title": "OpiCalc API Key",
+      "description": "Your OpiCalc API key.",
+      "type": "password",
+      "required": true
+    }
+  ],
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "publish": "npx @raycast/api@latest publish"
+  },
+  "devDependencies": {
+    "@raycast/api": "^2.18.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
+  }
+}
