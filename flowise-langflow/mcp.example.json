@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "opicalc": {
+      "command": "npx",
+      "args": ["-y", "@jjingofaroukk/opicalc-mcp@1.0.0"],
+      "env": {
+        "OPICALC_API_KEY": "REPLACE_WITH_YOUR_PRIVATE_API_KEY"
+      }
+    }
+  }
+}

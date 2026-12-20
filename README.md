@@ -23,6 +23,11 @@ npm test
 
 [Run a synthetic medication interaction reference app](streamlit-demo/README.md) with server-side API access and offline UI tests.
 
+## Agent frameworks
+
+- [AutoGen, Agno and Strands tools](agent-framework-tools/README.md) provide server-side reference lookups.
+- [Flowise and Langflow MCP setup](flowise-langflow/README.md) connects the published MCP package.
+
 ## Haystack
 
 [Haystack tool example](haystack-example/README.md) registers read-only OpiCalc reference tools.
